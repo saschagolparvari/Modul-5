@@ -47,8 +47,7 @@ Die erste Teständerung erfolgte noch ohne Audit-Eintrag.
 ### Ordnerstruktur
 
 - Notebooks/ - Dokumentation und praktische Übungen
-- Daten/ - Eingabedaten
-- artefakte/ - Testergebnisse, Parquet und SQLite
+- Daten/ - Eingabedaten, Testergebnisse, Parquet und SQLite
 - pipeline.py - Ursprüngliche Testpipeline
 
 ### Technische Voraussetzungen
