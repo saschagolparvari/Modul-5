@@ -1,0 +1,44 @@
+bestell_id,datum,kunde_email,land,produkt,menge
+4014,2026-04-13,noah.4014@example.com,DE,Headset,1
+4016,2026-04-14,paula.4016@example.com,DE,Dockingstation,4
+4023,17.04.2026,willi.4023@example.com,DE,Dockingstation,3
+4037,2026-04-25,leon.4037@example.com,DE,USB-C-Kabel,2
+4041,2026-04-26,paula.4041@example.com,de,Dockingstation,2
+4025,19.04.2026,yara.4025@example.com,de,Tastatur,4
+4002,2026-04-02,ben.4002@example.com,AT,Headset,1
+4021,2026-04-16,umut.4021@example.com,Deutschland,Tastatur,1
+4011,2026-04-07,katja.4011@example.com,DE,Tastatur,4
+4035,24.04.2026,jonas.4035@example.com,DE,Tastatur,2
+4030,2026-04-22,elif.4030@example.com,AT,Monitor 24 Zoll,1
+4045,30.04.2026,tessa.4045@example.com,DE,Tastatur,2
+4033,23.04.2026,hannes.4033@example.com,DE,Monitor 24 Zoll,4
+4019,2026-04-14,sam.4019@example.com,DE,Dockingstation,2
+4018,14.04.2026,rosa.4018@example.com,de,Monitor 24 Zoll,2
+4034,2026-04-24,ida.4034@example.com,DE,Tastatur,2
+4028,21.04.2026,clara.4028@example.com,DE,Dockingstation,2
+4042,2026-04-27,quentin.4042@example.com,AT,Dockingstation,4
+4010,2026-04-07,jonas.4010@example.com,AT,Maus,4
+4003,2026-04-03,clara.4003@example.com,AT,Headset,4
+4031,2026-04-23,finn.4031@example.com,Österreich,Maus,3
+4017,2026-04-14,quentin.4017@example.com,Deutschland,Headset,2
+4022,2026-04-16,vera.4022@example.com,DE,Tastatur,4
+4006,2026-04-03,finn.4006@example.com,Deutschland,Monitor 24 Zoll,4
+4032,2026-04-23,greta.4032@example.com,DE,Headset,3
+4044,2026-04-30,sam.4044@example.com,DE,Maus,1
+4007,2026-04-04,greta.4007@example.com,DE,Maus,2
+4036,2026-04-24,katja.4036@example.com,DE,USB-C-Kabel,2
+4039,26.04.2026,noah.4039@example.com,AT,Maus,4
+4012,09.04.2026,leon.4012@example.com,Österreich,Maus,4
+4001,01.04.2026,anna.4001@example.com,AT,Headset,3
+4013,2026-04-12,mira.4013@example.com,Deutschland,Maus,2
+4008,2026-04-05,hannes.4008@example.com,DE,Monitor 24 Zoll,4
+4019,2026-04-14,sam.4019@example.com,DE,Dockingstation,2
+4038,2026-04-25,mira.4038@example.com,AT,Dockingstation,2
+4027,2026-04-20,ben.4027@example.com,Österreich,Tastatur,2
+4007,2026-04-04,greta.4007@example.com,DE,Maus,2
+4009,2026-04-06,ida.4009@example.com,de,USB-C-Kabel,1
+4043,2026-04-28,rosa.4043@example.com,DE,Monitor 24 Zoll,3
+4015,2026-04-13,oliver.4015@example.com,at,Headset,3
+4029,22.04.2026,david.4029@example.com,DE,Monitor 24 Zoll,1
+4040,2026-04-26,oliver.4040@example.com,at,USB-C-Kabel,2
+4024,17.04.2026,xenia.4024@example.com,DE,Monitor 24 Zoll,3
